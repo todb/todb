@@ -17,7 +17,7 @@ In the past, I've been involved in intrusion prevention, vulnerability assessmen
 ### Vice President of Security Research
 
 Dragos  
-Oct 2026 - Present (2 months)
+Oct 2026 - Present (3 months)
 
 I hold the same role I held at runZero (Vice President of Security Research, since February 2025), now at Dragos following its acquisition of runZero in October 2026. I report to Dragos's Chief Research Officer, who is launching the company's research team.
 
@@ -70,7 +70,7 @@ I began my federal service at CISA as a vulnerability analyst and was quickly pr
 ### Podcaster
 
 Huge Success  
-May 2020 - Present (6 years 7 months)
+May 2020 - Present (6 years 8 months)
 
 I am the primary researcher, narrator, audio engineer, social media manager, and co-host of the internationally tolerated and award-shunning podcast, "Podsothoth: A Lovecraft Book Club." We also recently started a podcasting experiment, "War in Pieces," in which I (and others) read War and Peace, one sentence at a time. It is expected to be complete in approximately 58 years.
 
